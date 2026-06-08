@@ -25,4 +25,10 @@ O objetivo principal foi aplicar técnicas de manipulação de dados com a bibli
 - `README.md`: Documentação do projeto.
 
 ---
-Desenvolvido por [gabriellekeiko] como parte das atividades de análise de dados.
+## Autoria
+Este projeto foi desenvolvido por:
+* *Gabrielle Keiko*
+  * Aluna de Ciência de Dados e Machine Learning no *CEUB*
+  * Introdução a Ciência de Dados 2026
+  * E-mail institucional: gabrielle.keiko@sempreceub.com | E-mail pessoal: gkeiko.05@gmail.com
+  * Meu Perfil no LinkedIn: https://www.linkedin.com/in/gabrielle-keiko-9baa6a2b3/
